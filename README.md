@@ -30,7 +30,7 @@ Every Python CLI repository ships with **pure Python 3.11+ standard library**, *
 | Repository | Scale & Verification | Core Engineering Domains | License |
 |---|---|---|---|
 | [**`laabe-studio-devsecops-mini`**](https://github.com/himanny607-boop/laabe-studio-devsecops-mini) | **52 Zero-Dep CLI Scanners** · **1,769 Unit Tests** | Cloud IAM, K8s, IaC, FinOps, Post-Quantum CBOM, SLSA, AI/MCP & Supply-Chain Security | MIT |
-| [**`laabe-studio-devsecops-book-labs`**](https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs) | **13 Technical Book Code Labs** · **2,946 Unit Tests** | Official runnable code labs for 13 Amazon KDP DevSecOps, Edge, SLSA, PQC, Vault, Cilium & Data Platform books | MIT |
+| [**`laabe-studio-devsecops-book-labs`**](https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs) | **65 Technical Book Code Labs** · **7,762 Unit Tests** (`v2.0.0-complete`) | Official runnable code labs for all 65 Amazon KDP DevSecOps, Edge, SLSA, PQC, Vault, Cilium, SQLite, AI/MCP & Data Platform books | MIT |
 | [**`laabe-studio-substack-cli-vault`**](https://github.com/himanny607-boop/laabe-studio-substack-cli-vault) | **25 Single-File Security Auditors** · **154 Rules** · **25/25 `--self-test` PASS** (`v1.1.0`) | Curated single-file SARIF 2.1.0 CLI auditors from Substack Seasons 31–55 (PQC, SLSA, Cilium eBPF, Vault, FinOps, BGP/RPKI, MCP, RLS, SOC 2) | MIT |
 | [**`laabe-studio-3d-parametric-scad`**](https://github.com/himanny607-boop/laabe-studio-3d-parametric-scad) | **145 Parametric OpenSCAD Hardware Kits** · **405 `.scad` Sources** | Open-source 3D-printable parametric Gridfinity organizers, homelab racks, under-desk mounts & desk hardware | MIT |
 
@@ -62,7 +62,7 @@ Upgrade from our MIT open-source core to production enterprise rule packs, multi
 
 - **Zero External Runtime Dependencies**: Pure Python 3.11+ standard library and single-file HTML5 — immune to transitive supply-chain compromise.
 - **Deterministic & Air-Gap Ready**: Reproducible JSON & OASIS SARIF 2.1.0 outputs with built-in `--self-test` gates and zero telemetry.
-- **Built for Scale**: Over **4,700+ automated tests**, **292 free offline browser tools**, **145 parametric OpenSCAD hardware kits**, **55 interactive HTML5 games**, and **132 commercial Pro CLIs** under one unified sovereign architecture.
+- **Built for Scale**: Over **9,500+ automated tests**, **292 free offline browser tools**, **145 parametric OpenSCAD hardware kits**, **55 interactive HTML5 games**, and **132 commercial Pro CLIs** under one unified sovereign architecture.
 
 ---
 
