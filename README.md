@@ -12,6 +12,22 @@ Welcome to the official GitHub hub for **Laabe Studio** (by **QuanTong Master In
 
 ---
 
+## Top 5 Bestselling Pro Editions (Instant Stripe & Whop Checkout)
+
+Zero-dependency, offline-first production security CLI suites with full SARIF 2.1.0 CI gates, remediation blueprints, and one-time lifetime licensing — instant delivery via **Stripe Direct Checkout** or our [**Whop Flagship Store (80+ Pro Editions)**](https://whop.com/laabe-studio/):
+
+| SKU | Pro Edition | Highlights & License | Price | Direct Checkout |
+|---|---|---|---|---|
+| **`LS-140`** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** | SHA-256 MCP tool-schema pinning, sandbox isolation & prompt-injection SARIF 2.1.0 gate | **`$129`** | [**Instant Checkout →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
+| **`LS-137`** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** | X.509/JWT-SVID lifecycle enforcement, trust-domain federation & workload attestation CLI | **`$129`** | [**Instant Checkout →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
+| **`LS-139`** | **OpenTelemetry & Observability PII Vault Guard Pro** | Span/log/metric PII & secret redaction linter, OTLP collector hardening & cardinality audit | **`$99`** | [**Instant Checkout →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
+| **`LS-141`** | **API Gateway Kong, Envoy & WAF Policy Guard Pro** | Kong/Envoy mTLS, JWT/JWKS, rate-limit & Cloud WAF OWASP ruleset auditor (`GW001–GW028`) | **`$89`** | [**Instant Checkout →**](https://buy.stripe.com/eVq4gB66P6S7dt1gmbfQI2g) |
+| **`LS-130`** | **500-Seat Global Enterprise Security Suite (Sovereign Master Vault)** | Complete multi-org DevSecOps policy packs, board compliance bundles & 500-seat enterprise license | **`$999`** | [**Enterprise Checkout →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
+
+> **Full Storefront & Free Tools:** [**Whop Flagship (80+ Instant-Download Pro Editions)**](https://whop.com/laabe-studio/) · [**Free 316 Offline Browser Tools Hub**](https://himanny607-boop.github.io/laabe-studio-site/tools/) · [**All 141 Live Stripe Checkouts**](https://himanny607-boop.github.io/laabe-studio-site/)
+
+---
+
 ## Live Interactive Web Apps (Zero-CDN · Offline-First)
 
 Run instantly in any modern browser — no accounts, no trackers, no server round-trips:
